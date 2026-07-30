@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "labjack-u3-cli"
+version = "0.1.0"
+description = "Python interactive shell for LabJack U3 devices for bench use."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "Patricio Alarcon Diaz" },
+]
+dependencies = [
+    "LabJackPython>=2.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/PatrickADz/labjack-u3-cli"
+
+[project.scripts]
+labjack-u3 = "labjack_u3.shell:main"
+
+[tool.setuptools.packages.find]
+include = ["labjack_u3*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
