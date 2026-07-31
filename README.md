@@ -161,6 +161,3 @@ labjack-u3-cli/
 
 MIT. See [LICENSE](LICENSE).
 
-## Author
-
-PatrickADz [PatrickADz](https://github.com/PatrickADz)
